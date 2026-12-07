@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "hwp-pilot": {
+            "type": "http",
+            "url": "https://hwpilot.com/api/mcp"
+        }
+    }
+}
