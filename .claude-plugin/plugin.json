@@ -9,6 +9,7 @@
     },
     "homepage": "https://hwpilot.com",
     "repository": "https://github.com/tyohnn/hwpilot-claude-plugin",
+    "license": "MIT",
     "keywords": [
         "hwp",
         "hwpx",
