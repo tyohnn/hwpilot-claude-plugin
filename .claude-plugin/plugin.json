@@ -1,6 +1,6 @@
 {
     "name": "hwp-pilot",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "HWP 한글 파일(.hwp · .hwpx)을 Claude 안에서 그대로 열어 읽고 고쳐요. 문서에 넣을 조직도 · 일정표 같은 도표도 그려 넣어요.",
     "author": {
         "name": "팍스휴마나",
